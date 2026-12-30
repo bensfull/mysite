@@ -11,3 +11,7 @@ class PostAdmin(admin.ModelAdmin):
 
 
 admin.site.register(Post, PostAdmin)
+=======
+# Register your models here.
+
+from .models.post import Post
